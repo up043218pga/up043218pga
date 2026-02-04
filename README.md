@@ -1,16 +1,15 @@
-## Hi there 👋
+# ¡Hola! Soy la cuenta de prueba de Metodología de la Programación 👋
 
-<!--
-**up043218pga/up043218pga** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Este perfil se utiliza para probar el flujo de trabajo de **GitHub Classroom** y la integración con las tareas de la **Universidad Politécnica de Aguascalientes**.
 
-Here are some ideas to get you started:
+## 🚀 Proyectos Actuales
+- Realizando pruebas de `git merge` y `rebase` para materiales de clase.
+- Configuración de repositorios para el curso de **Control de Sistemas de Energía**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Herramientas
+- **Lenguajes:** C++ / MATLAB
+- **Editor:** Visual Studio Code
+- **Hardware:** Ender 3 V3 SE / Raspberry Pi
+
+---
+*Nota: Este es un perfil de estudiante ficticio para fines docentes.*
